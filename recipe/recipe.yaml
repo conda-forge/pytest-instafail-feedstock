@@ -31,7 +31,7 @@ tests:
   - python:
       imports:
         - pytest_instafail
-      pip_check: false
+      pip_check: true
       python_version:
         - ${{ python_min }}.*
         - "*"
